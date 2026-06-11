@@ -1,0 +1,36 @@
+.employee-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.employee-table th,
+.employee-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.employee-table th {
+  background-color: #f4f4f4;
+}
+
+.action-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+.edit-btn {
+  color: #0d6efd;
+}
+
+.delete-btn {
+  color: #dc3545;
+}
+
+.action-btn:hover {
+  transform: scale(1.1);
+}
